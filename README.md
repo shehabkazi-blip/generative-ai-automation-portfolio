@@ -8,6 +8,8 @@ A curated engineering portfolio showcasing production **n8n AI automation pipeli
 
 End-to-end automated workflows running on self-hosted `n8n` to eliminate repetitive marketing and catalog operations:
 
+* **Workflow JSON Blueprint:** [`01-n8n-automation/zngbd-products-autoupdate-workflow.json`](01-n8n-automation/zngbd-products-autoupdate-workflow.json) — Sanitized n8n workflow featuring API fetching, Google Sheets sync, custom JavaScript change detection (`Compare Code`), and conditional updates (`Has Changes?`).
+
 ### Production n8n Instance Overview
 ![n8n Dashboard Overview](01-n8n-automation/n8n-dashboard-overview.png)
 
